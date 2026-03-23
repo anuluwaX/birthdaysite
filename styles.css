@@ -1,0 +1,97 @@
+body {
+    text-align: center;
+    font-family: 'Happy Monkey', cursive;
+    background: linear-gradient(#a2d2ff, #EFB0C9);
+    color: #ffffff;
+}
+
+h1, h2, h3, h4, p {
+    text-shadow: 0 0 1px black;
+}
+
+#bff-img {
+    width: 150px;
+    border-radius: 50%;
+    border: 6px solid #EFB0C9;
+    margin-bottom: 10px;
+}
+
+#bday-age {
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 5px 0 10px 0;
+}
+
+#bday-date {
+    margin: 0;
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gift-section {
+    margin-top: 50px;
+}
+
+.gift-title {
+    margin-bottom: 10px;
+}
+
+.gift-hint {
+    margin-top: 0;
+}
+
+#gift-img-cheers {
+    height: 200px;
+}
+
+.gift-img {
+    margin: 20px auto;
+    max-width: 400px;
+    height: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("images/gold-ribbon.avif");
+    background-size: cover;
+}
+
+#gift-img-happy:hover {
+    background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDRjbWxuNWp1eTZwZWF2Y2JkdWMxamlpc3N4c2dtYjM1aGtiZmFqNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DXhmNiA8F1i4fLnMdb/giphy.gif");
+}
+
+#gift-img-hot:hover {
+    background-image: url("https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3eWpqd3Mxc3UxeTdneTk5dWx0dnZicm9xeWN6MHlma3hrMTk2NXFrMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xH70w747Icg1MQUiRC/giphy.gif");
+    
+}
+
+#gift-img-genius:hover {
+    background-image: url("https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YmRndjZ4ajc3NHVyd2Nkd3YyZXoxaW5weHFnbm5kZXZ4YTFpY2w4MyZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/iDbLImVEdQ1hRUl3xl/giphy.gif");
+}
+
+#gift-img-badass:hover {
+    background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnFvaW0zcnhtMWRwbnVoMHU4NnNqcHY3bWd1OWNyOTV5ZXQyb2p3cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VIoJEvVTq8X1R3fqP7/giphy.gif");
+}
+
+#gift-img-cheers:hover {
+    background-image: url("https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDAyanFkcHpncTNkcjF0NWwyeHNxZW82bDNtZG8xYmU5NGo4OXdpdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1RlnA9XAzinKw/giphy.gif");
+    width: 300px;
+    background-size: cover;
+}
+
+#footer {
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px;
+}
+
+a {
+    color: white;
+}
+
